@@ -1,0 +1,9 @@
+public claas SimpleInterest{
+public Static void main (Streng [] args){
+int principal =30;
+int rate =20; 
+int time =3; 
+System.out.println((principal*rate*time)/100);}
+}
+
+ 
